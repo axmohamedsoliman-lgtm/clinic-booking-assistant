@@ -31,7 +31,7 @@ and retrieved document excerpts are also sent to the configured model.
 ```dotenv
 AI_BASE_URL=https://generativelanguage.googleapis.com/v1beta/openai
 AI_API_KEY=your_new_key_here
-AI_MODEL=gemini-helium
+AI_MODEL=gemini-3.8-flash
 AI_EMBEDDING_MODEL=
 ```
 
