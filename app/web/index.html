@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f5">
+  <title>Clinic Companion</title>
+  <link rel="stylesheet" href="/style.css?v=2">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="/" aria-label="Clinic Companion home">
+        <span class="brand-mark" aria-hidden="true">+</span>
+        <span><strong>Clinic</strong><small>COMPANION</small></span>
+      </a>
+      <div class="sidebar-section">
+        <div class="section-heading">
+          <h2 data-en="Clinic team" data-ar="الفريق الطبي">Clinic team</h2>
+        </div>
+        <div id="doctors" class="doctor-list"><p class="muted">Loading…</p></div>
+      </div>
+      <div class="sidebar-section documents-section">
+        <div class="section-heading">
+          <h2 data-en="Clinic documents" data-ar="مستندات العيادة">Clinic documents</h2>
+          <span id="document-count" class="count-badge">0</span>
+        </div>
+        <label class="upload-button" for="document-file">
+          <span aria-hidden="true">↑</span>
+          <span data-en="Add a document" data-ar="أضف مستندًا">Add a document</span>
+        </label>
+        <input id="document-file" type="file" accept=".pdf,.txt,.md">
+        <p class="hint" data-en="PDF, TXT or Markdown · up to 8 MB" data-ar="PDF أو TXT أو Markdown · حتى 8 ميغابايت">PDF, TXT or Markdown · up to 8 MB</p>
+        <div id="documents" class="document-list"></div>
+      </div>
+      <div class="sidebar-footer">
+        <span class="status-dot"></span>
+        <span id="connection-status" data-en="Checking assistant…" data-ar="جارٍ التحقق من المساعد…">Checking assistant…</span>
+      </div>
+    </aside>
+
+    <main class="main-panel">
+      <header class="topbar">
+        <div class="breadcrumbs"><span data-en="Patient services" data-ar="خدمات المرضى">Patient services</span><span aria-hidden="true">/</span><strong data-en="Assistant" data-ar="المساعد">Assistant</strong></div>
+        <button id="language-toggle" class="language-toggle" type="button" aria-label="Switch language">عربي <span aria-hidden="true">↗</span></button>
+      </header>
+
+      <section class="conversation" aria-live="polite">
+        <div class="welcome" id="welcome">
+          <div class="welcome-icon" aria-hidden="true">✳</div>
+          <p class="eyebrow" data-en="A little help goes a long way" data-ar="مساعدة بسيطة تصنع فرقًا">A little help goes a long way</p>
+          <h1 data-en="How can we help<br>you feel better?" data-ar="كيف يمكننا مساعدتك<br>اليوم؟">How can we help<br>you feel better?</h1>
+          <p class="welcome-copy" data-en="Ask about clinic services or find a time that works for you. We’ll take it one step at a time." data-ar="اسأل عن خدمات العيادة أو ابحث عن موعد يناسبك. سنساعدك خطوة بخطوة.">Ask about clinic services or find a time that works for you. We’ll take it one step at a time.</p>
+          <div class="suggestions">
+            <button type="button" class="suggestion" data-message-en="What services does the clinic offer?" data-message-ar="ما الخدمات التي تقدمها العيادة؟"><span aria-hidden="true">✦</span><span data-en="Explore clinic services" data-ar="استكشف خدمات العيادة">Explore clinic services</span><span aria-hidden="true">↗</span></button>
+            <button type="button" class="suggestion" data-message-en="What appointment times are available?" data-message-ar="ما المواعيد المتاحة؟"><span aria-hidden="true">◷</span><span data-en="Find an appointment" data-ar="ابحث عن موعد">Find an appointment</span><span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+        <div id="messages" class="messages"></div>
+      </section>
+
+      <footer class="composer-wrap">
+        <form id="chat-form" class="composer">
+          <textarea id="message-input" rows="1" maxlength="2000" placeholder="Ask us anything…" aria-label="Your message"></textarea>
+          <button id="send-button" class="send-button" type="submit" aria-label="Send message"><span aria-hidden="true">↑</span></button>
+        </form>
+        <p class="disclaimer" data-en="For urgent symptoms, contact local emergency services. This assistant does not provide medical advice." data-ar="في الحالات العاجلة، اتصل بخدمات الطوارئ المحلية. هذا المساعد لا يقدم نصائح طبية.">For urgent symptoms, contact local emergency services. This assistant does not provide medical advice.</p>
+      </footer>
+    </main>
+  </div>
+  <script src="/app.js?v=2" defer></script>
+</body>
+</html>
